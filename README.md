@@ -5,7 +5,7 @@
 [![Tests](https://github.com/SoulBladerMD/SBMD-GCC-LConnect-RGB-Stack-Control-Center/actions/workflows/tests.yml/badge.svg)](https://github.com/SoulBladerMD/SBMD-GCC-LConnect-RGB-Stack-Control-Center/actions/workflows/tests.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4.svg)](#requirements)
-[![Sponsor](https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?logo=githubsponsors)](https://github.com/sponsors/SoulBladerMD)
+[![Donate via PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=MMDUSVMYVEV6E)
 
 A Windows RGB interoperability bridge that reads the active lighting state from
 **Gigabyte Control Center (GCC)** and applies a configurable native effect to

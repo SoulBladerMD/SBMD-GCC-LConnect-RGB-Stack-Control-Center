@@ -149,7 +149,6 @@ Builder-ът никога не пакетира съществуващите `co
 Ако bridge-ът Ви е полезен, можете да подкрепите бъдещите хардуерни тестове,
 новите mappings и развитието на интерфейса:
 
-- [GitHub Sponsors — SoulBladerMD](https://github.com/sponsors/SoulBladerMD)
 - [PayPal donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=MMDUSVMYVEV6E)
 
 Даренията са изцяло доброволни и не променят правата, предоставени от GPL.
