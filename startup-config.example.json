@@ -1,0 +1,54 @@
+{
+  "startup_pipeline": [
+    {
+      "id": "lconnect",
+      "name": "L-Connect 3",
+      "kind": "lconnect",
+      "enabled": true,
+      "path": "C:\\Program Files\\Lian-Li\\L-Connect 3\\L-Connect 3.exe",
+      "process_names": ["L-Connect 3"],
+      "settle_seconds": 0
+    },
+    {
+      "id": "gcc",
+      "name": "Gigabyte Control Center",
+      "kind": "gcc",
+      "enabled": true,
+      "path": "C:\\Program Files\\GIGABYTE\\Control Center\\GCC.exe",
+      "process_names": ["GCC"],
+      "settle_seconds": 12
+    },
+    {
+      "id": "icue",
+      "name": "Corsair iCUE",
+      "kind": "app",
+      "enabled": false,
+      "path": "C:\\Program Files\\Corsair\\Corsair iCUE5 Software\\iCUE.exe",
+      "process_names": ["iCUE"],
+      "settle_seconds": 20
+    },
+    {
+      "id": "deepcool",
+      "name": "DeepCool",
+      "kind": "deepcool",
+      "enabled": false,
+      "path": "C:\\Program Files\\DeepCool\\DeepCool\\DeepCool.exe",
+      "process_names": ["DeepCool"],
+      "settle_seconds": 15
+    },
+    {
+      "id": "bridge",
+      "name": "SBMD RGB Bridge",
+      "kind": "bridge",
+      "enabled": true,
+      "path": "",
+      "process_names": [],
+      "settle_seconds": 0
+    }
+  ],
+  "initial_delay_seconds": 15,
+  "lconnect_ready_timeout_seconds": 120,
+  "deepcool_service_timeout_seconds": 120,
+  "deepcool_usb_error_threshold": 3,
+  "deepcool_relaunch_if_early": false
+}

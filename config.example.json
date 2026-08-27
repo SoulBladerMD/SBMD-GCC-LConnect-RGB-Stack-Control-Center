@@ -1,0 +1,23 @@
+{
+  "gcc_state_path": "C:\\Program Files\\GIGABYTE\\Control Center\\usdata2.xml",
+  "lconnect_url": "http://127.0.0.1:11021/",
+  "poll_interval_ms": 350,
+  "controller_type_id": "auto",
+  "groups": [],
+  "direction": 0,
+  "brightness_override": null,
+  "speed_override": null,
+  "lighting_mode": "merged",
+  "off_behavior": "blackout",
+  "cycle_effect": "rainbow_morph",
+  "effect_mappings": {
+    "static": {"effect": "static", "colors": ["gcc"]},
+    "pulse": {"effect": "breathing", "colors": ["gcc"]},
+    "flash": {"effect": "meteor", "colors": ["gcc"], "direction": 0},
+    "double_flash": {"effect": "runway", "colors": ["#FFFFFF", "gcc"], "direction": 0},
+    "cycle": {"effect": "rainbow_morph", "colors": []},
+    "rainbow": {"effect": "rainbow", "colors": [], "direction": 0},
+    "off": {"effect": "static", "colors": ["gcc"]}
+  },
+  "group_lighting_profiles": {}
+}

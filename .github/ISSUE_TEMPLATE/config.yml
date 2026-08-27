@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/SoulBladerMD/SBMD-GCC-LConnect-RGB-Stack-Control-Center/security/advisories/new
+    about: Report security problems privately. Do not open a public issue.
+

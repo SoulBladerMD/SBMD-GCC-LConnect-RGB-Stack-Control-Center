@@ -1,0 +1,28 @@
+# Machine-specific runtime configuration
+/config.json
+/startup-config.json
+
+# Runtime logs and diagnostics
+*.log
+*.dmp
+*.etl
+diagnostics/
+captures/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Builds and editors
+/dist/
+/build/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
